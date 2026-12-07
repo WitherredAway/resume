@@ -1,14 +1,14 @@
 {
   "github": {
     "poketwo": {
-      "commits": 3996,
-      "merged_pull_requests": 703,
-      "pull_requests": 811,
+      "commits": 4006,
+      "merged_pull_requests": 714,
+      "pull_requests": 824,
       "repositories": 8
     },
     "wearos": {
-      "downloads": 1409,
-      "releases": 10,
+      "downloads": 1499,
+      "releases": 14,
       "stars": 35
     },
     "yeet": {
